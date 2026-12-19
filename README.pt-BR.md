@@ -14,7 +14,9 @@ A sequência de galerias orienta a interpretação; reservas protegem acervos fo
 
 ## Capturas e demonstração
 
-<!-- real-demo -->
+![Screenshot](assets/screen.png)
+
+![Demo](assets/demo.gif)
 
 Capturas reais são geradas pelo [workflow de testes](https://github.com/allyxzs/ara2326/actions).
 
